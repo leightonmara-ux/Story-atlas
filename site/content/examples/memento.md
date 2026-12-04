@@ -79,6 +79,7 @@ Others thought the structure was the whole show. **Roger Ebert**, in the *Chicag
 - **Sammy in the care home** (second half): watch the person who crosses the frame.
 - **The Polaroid developing into colour** (about the last eighth): the one moment the two strands touch.
 - **The last colour scene** (final minutes): Leonard writing the caption on Teddy's photo and choosing his next "John G."
+- **Two-person scenes** (throughout): check whose side the camera sits on. Does Leonard get the closer shots while Teddy or Natalie stay in wider or over-the-shoulder framing? Favouring one character in the coverage is a classic way to align us with them (Murray Smith's *alignment*, in *Whose side are we on?*). It fits Nolan's stated aim of never stepping fully outside Leonard's head, and it's part of why we trust him until the ending turns that trust against us.
 
 ## Try it
 
