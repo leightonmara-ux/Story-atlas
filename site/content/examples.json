@@ -266,6 +266,24 @@
     ]
   },
   {
+    "id": "memento",
+    "title": "Memento",
+    "year": 2000,
+    "medium": "Film",
+    "by": "Christopher Nolan (writer-director, from a story by Jonathan Nolan); Wally Pfister (cinematography); Dody Dorn (editing); Guy Pearce, Carrie-Anne Moss, Joe Pantoliano",
+    "summary": "A noir thriller whose two interleaved strands, one in colour running backwards and one in black and white running forwards, lock the camera inside its amnesiac hero's head, so the structure itself makes us share his condition.",
+    "lessons": [
+      "narrative-order",
+      "point-of-view",
+      "camera",
+      "editing",
+      "mise-en-scene",
+      "shared-core",
+      "allegiance",
+      "genre-promise"
+    ]
+  },
+  {
     "id": "nights-of-cabiria",
     "title": "Nights of Cabiria",
     "year": 1957,
